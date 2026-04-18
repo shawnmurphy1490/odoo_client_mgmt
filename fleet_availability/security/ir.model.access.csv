@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_fleet_availability_fleet_availability,fleet_availability.fleet_availability,model_fleet_availability_fleet_availability,base.group_user,1,1,1,1
